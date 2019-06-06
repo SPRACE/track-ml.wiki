@@ -1,8 +1,8 @@
-## 1) create 6 different sets of fake tracks based on the first 10000 tracks using (Create_fake_tracks.py) from file:
+## 1) create 6 different sets of fake tracks based on the first 10000 tracks using (Create_fake_tracks.py) from file **(for training only)**:
 
 /data/trackMLDB/analysis/train_4_realv3
 
-## 2) Create 6 different sets of fake tracks based on the first 10000 tracks using (Create_fake_tracks.py) from file:
+## 2) Create 6 different sets of fake tracks based on the first 10000 tracks using (Create_fake_tracks.py) from file **(for inference only)**:
 
 /data/trackMLDB/analysis/train_5_realv3
 
