@@ -45,7 +45,7 @@ python predict.py /data/DStotal0.005T4
 
 - Evaluation in a different dataset  99.40%
 
-- Predicting all the tracks of dataset unused in training phase achieved an accuracy of ~ 90%
+- Predicting all the tracks of dataset unused in training phase achieved an accuracy of ~ 98%
 
 real correctly classified=9550 
 
