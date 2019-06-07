@@ -43,5 +43,14 @@ python classify-Tracks.py /data/DStotalV20.01
 python predict.py /data/DStotal0.005T4
 ```
 
-- Evaluation in a different dataset returns the same accuracy
+- Evaluation in a different dataset  99.40%
+
 - Predicting all the tracks of dataset unused in training phase achieved an accuracy of ~ 90%
+
+real correctly classified=9550 
+
+real incorrectly classified=7 
+
+fake correctly classified=9886 
+
+fake incorrectly classified=356
