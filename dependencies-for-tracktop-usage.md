@@ -1,14 +1,22 @@
 ## Creating a conda environment
-`$ conda create -n your_conda_name`
+```
+$ conda create -n your_conda_name
+```
 
 ## Activating your conda environment 
-`$ conda activate your_conda_environment`
+```
+$ conda activate your_conda_environment
+```
 
 ## Making environment accessible by jupyter notebook
-`$ python -m ipykernel install --user --your_conda_name --display-name "your_conda_name"`
+```
+$ python -m ipykernel install --user --your_conda_name --display-name "your_conda_name"
+```
 
 ## Installing dependencies for tracktop usage 
-`$ conda install plotly matplotlib seaborn pandas numexpr ipykernel nbformat`
+```
+$ conda install plotly matplotlib seaborn pandas numexpr ipykernel nbformat
+```
 
 ## Installing the track-ml library
 ```
@@ -17,7 +25,9 @@ $ pip install --user trackml-library
 ```
 
 ## Cloning track-ml repo
-`$ git clone https://github.com/SPRACE/track-ml.git`
+```
+$ git clone https://github.com/SPRACE/track-ml.git
+```
 
 ## To use tracktop functions in your python code:
 ```
