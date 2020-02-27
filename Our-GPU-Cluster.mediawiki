@@ -1,4 +1,11 @@
-{| *Name* | *Machine* | *Architecture* | *Cores* | *Memory* | *GPU* |
+{| 
+! style="text-align:left;"| Name
+! Machine
+! Architecture
+! Cores
+! Memory
+! GPU
+|-
 | top01		
 | Intel(R) Xeon(R) CPU E5-2670 0 @ 2.60GHz			
 | Sandy Bridge EP	
