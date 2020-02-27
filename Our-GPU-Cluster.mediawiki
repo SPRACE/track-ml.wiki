@@ -32,7 +32,7 @@
 | Skylake 
 | 96 cores 
 | 188 G	
-| Titan V |
+| Titan V
 |-
 | top05		
 | Intel(R) Xeon(R) CPU E5-2690 v2 @ 3.00GHz			
