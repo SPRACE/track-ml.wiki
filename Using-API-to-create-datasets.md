@@ -2,7 +2,7 @@
 
 **lib_path** :
 
-Path of `tracktop.py` file
+Path of `track-ml` from kaggle library. 
 
 **input_dir**: 
 
