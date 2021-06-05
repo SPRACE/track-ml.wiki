@@ -68,7 +68,7 @@ $ docker build -t exatrkx-docker-gpu .
 ```
 # Running ExatrkX pipeline example using Docker Container
 
-The volume in this Docker configuration are defined to be used for input and input data. 
+The volume in this Docker configuration are defined to be used for input and output data. 
 For exemplification, this tutorial will use the folder `data` in this repository:
 
 At the root of this repository, set the env var `EXATRKX_DATA` to define you folder to I/O:
