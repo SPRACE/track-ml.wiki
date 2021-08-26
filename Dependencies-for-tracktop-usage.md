@@ -10,7 +10,7 @@ $ conda activate your_conda_environment
 
 ## Making environment accessible by jupyter notebook
 ```
-$ python -m ipykernel install --name "your_conda_name" --display-name "your_conda_name"
+$ python -m ipykernel install --name "your_conda_name" --display-name "your_conda_name" --user
 ```
 
 ## Installing dependencies for tracktop usage 
